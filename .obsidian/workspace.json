@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "73584be5ff3fd0ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a6199e2dfaa4dec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d042f3f72dd2406",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "04 - Resources/x265 Encoding Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "x265 Encoding Guide"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "06d8116314f85b1e",
+    "type": "split",
+    "children": [
+      {
+        "id": "262fb1e02d19af32",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1fbef88f216ea0a7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "eb151a1e18ac6cae",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "369396249fec070a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "395d828993a03da4",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c84125784a0de0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d5ef64f9e76e424b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "04 - Resources/x265 Encoding Guide.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for x265 Encoding Guide"
+            }
+          },
+          {
+            "id": "81880435d1312f52",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "04 - Resources/x265 Encoding Guide.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from x265 Encoding Guide"
+            }
+          },
+          {
+            "id": "7e9d6ae1b9d1b36f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bfc7b47bf6ee6cb9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5bced764f2e1f6d9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "04 - Resources/x265 Encoding Guide.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of x265 Encoding Guide"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "2d042f3f72dd2406",
+  "lastOpenFiles": [
+    "04 - Resources/Video Fundamentals.md",
+    "04 - Resources/JIT Encoding Resources.md",
+    "04 - Resources/HLS Protocol Deep Dive.md",
+    "04 - Resources/FFmpeg Deep Dive.md",
+    "04 - Resources/Container Formats Deep Dive.md",
+    "04 - Resources/Codec Internals - How Compression Works.md",
+    "02 - Projects/Just-In-Time Video Encoding - Deep Dive.md",
+    "04 - Resources/Building a JIT Encoding Service.md",
+    "03 - Areas.md",
+    "Home.md",
+    "04 - Resources/x265 Encoding Guide.md",
+    "04 - Resources/What is JIT Video Encoding.md",
+    "CDN Integration.md",
+    "Video Codecs Overview.md",
+    "05 - Templates/Project.md",
+    "05 - Templates/Meeting Note.md",
+    "05 - Templates/Daily Note.md",
+    "05 - Templates/Basic Note.md",
+    "Welcome.md",
+    "Home.md.tmp.19093.1767294150079",
+    "05 - Templates/Project.md.tmp.19093.1767294138012",
+    "06 - Archive",
+    "05 - Templates",
+    "04 - Resources",
+    "03 - Areas",
+    "02 - Projects",
+    "01 - Daily Notes",
+    "00 - Inbox",
+    "Untitled.base"
+  ]
+}
